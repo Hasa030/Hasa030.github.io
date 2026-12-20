@@ -8,7 +8,7 @@
         "title": "Welcome to the mailbox!",
         "body": "Thanks for playing Bossfall. This is where you will get game news, and gifts when something goes wrong. To celebrate the opening, here is something to start the holidays well. Happy boss hunting!"
       },
-      "gifts": [{ "t": "gems", "n": 200 }, { "t": "chest", "id": "iron", "n": 1 }],
+      "gifts": [{ "t": "gold", "n": 200 }, { "t": "chest", "id": "iron", "n": 1 }],
       "since": "2026-12-20",
       "until": "2027-01-31"
     }
