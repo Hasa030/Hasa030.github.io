@@ -1,3 +1,16 @@
 {
-  "letters": []
+  "letters": [
+    {
+      "id": "bienvenue-2026-12",
+      "title": "Bienvenue dans la boîte aux lettres !",
+      "body": "Merci de jouer à Bossfall. C'est ici que tu recevras les nouvelles du jeu et des cadeaux quand quelque chose tourne mal. Pour fêter l'ouverture, voici de quoi bien commencer les fêtes. Bonne chasse aux boss !",
+      "en": {
+        "title": "Welcome to the mailbox!",
+        "body": "Thanks for playing Bossfall. This is where you will get game news, and gifts when something goes wrong. To celebrate the opening, here is something to start the holidays well. Happy boss hunting!"
+      },
+      "gifts": [{ "t": "gold", "n": 200 }, { "t": "chest", "id": "iron", "n": 1 }],
+      "since": "2026-12-20",
+      "until": "2027-01-31"
+    }
+  ]
 }
